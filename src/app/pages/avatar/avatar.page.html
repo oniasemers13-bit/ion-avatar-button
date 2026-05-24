@@ -1,0 +1,16 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Ion Avatar</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-list>
+    <ion-item *ngFor="let u of usuarios">
+      <ion-avatar slot="start">
+        <img [src]="u.img" [alt]="u.nombre" />
+      </ion-avatar>
+      <ion-label>{{ u.nombre }}</ion-label>
+    </ion-item>
+  </ion-list>
+</ion-content>

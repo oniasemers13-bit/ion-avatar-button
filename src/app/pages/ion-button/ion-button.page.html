@@ -1,0 +1,38 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Ion Button</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-button expand="block" (click)="onClick('default')">
+    Default Button
+  </ion-button>
+
+  <ion-button expand="block" fill="outline" (click)="onClick('outline')">
+    Outline Button
+  </ion-button>
+
+  <ion-button expand="block" fill="clear" (click)="onClick('clear')">
+    Clear Button
+  </ion-button>
+
+  <ion-button expand="block" color="danger" (click)="onClick('danger')">
+    Danger Button
+  </ion-button>
+
+  <ion-button expand="block" color="success" (click)="onClick('success')">
+    Success Button
+  </ion-button>
+
+  <ion-button expand="block" [disabled]="true">
+    Disabled Button
+  </ion-button>
+
+  <ion-button expand="block" color="warning" (click)="onClick('icono')">
+    <ion-icon slot="start" name="star"></ion-icon>
+    Con Icono
+  </ion-button>
+
+</ion-content>
